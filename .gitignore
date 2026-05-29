@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+logs/*
+!logs/.gitkeep
+
+checkpoints*/
+*.ckpt
+*.pt
+*.pth
+
+.DS_Store
+Thumbs.db
